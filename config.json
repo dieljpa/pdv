@@ -1,0 +1,20 @@
+{
+  "app": {
+    "name": "HI Automações ERP",
+    "version": "2.0.0"
+  },
+  "mode": "server",
+  "mode_locked": true,
+  "terminal": {
+    "id": "TERMINAL-MLVQ0T8K-XJOOHU",
+    "name": "Terminal Principal"
+  },
+  "server": {
+    "port": 3000,
+    "host": "0.0.0.0"
+  },
+  "client": {
+    "serverUrl": "",
+    "autoSync": true
+  }
+}
